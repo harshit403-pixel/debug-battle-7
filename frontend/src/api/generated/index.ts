@@ -7,7 +7,6 @@ export { CancelablePromise, CancelError } from './core/CancelablePromise';
 export { OpenAPI } from './core/OpenAPI';
 export type { OpenAPIConfig } from './core/OpenAPI';
 
-export type { ApiError } from './models/ApiError';
 export type { AuthResult } from './models/AuthResult';
 export { AuthUser } from './models/AuthUser';
 export type { Cart } from './models/Cart';
